@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>She Can Foundation</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#F8F6F3;
+    color:#2D3748;
+}
+
+/* HERO SECTION */
+
+header{
+    min-height:100vh;
+    background:
+    linear-gradient(rgba(75,85,99,0.75),
+    rgba(75,85,99,0.75)),
+    url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1600");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero{
+    max-width:700px;
+    color:white;
+}
+
+.hero h1{
+    font-size:3.5rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.2rem;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+/* BUTTON */
+
+.btn{
+    display:inline-block;
+    text-decoration:none;
+    padding:15px 35px;
+    background:#D4A373;
+    color:white;
+    border-radius:50px;
+    font-weight:bold;
+    transition:0.4s;
+    box-shadow:0 4px 15px rgba(212,163,115,0.4);
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 25px rgba(212,163,115,0.6);
+}
+
+/* ABOUT */
+
+.about{
+    padding:80px 10%;
+    display:flex;
+    gap:50px;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.about img{
+    width:100%;
+    max-width:500px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.about-content{
+    flex:1;
+}
+
+.about-content h2{
+    color:#6B7280;
+    margin-bottom:20px;
+    font-size:2rem;
+}
+
+.about-content p{
+    line-height:1.9;
+    font-size:1rem;
+}
+
+/* IMPACT SECTION */
+
+.impact{
+    padding:70px 10%;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    width:250px;
+    padding:30px;
+    text-align:center;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    font-size:2.2rem;
+    color:#D4A373;
+    margin-bottom:10px;
+}
+
+/* QUOTE SECTION */
+
+.quote{
+    background:white;
+    padding:80px 20px;
+    text-align:center;
+}
+
+.quote h2{
+    color:#6B7280;
+    font-style:italic;
+    font-weight:400;
+    max-width:700px;
+    margin:auto;
+}
+
+/* FOOTER */
+
+footer{
+    background:#4B5563;
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+footer h3{
+    margin-bottom:10px;
+}
+
+footer p{
+    margin:10px 0;
+}
+
+.footer-links{
+    margin-top:20px;
+}
+
+.footer-links a{
+    color:#D4A373;
+    text-decoration:none;
+    margin:0 15px;
+    transition:0.3s;
+}
+
+.footer-links a:hover{
+    color:white;
+}
+
+.copyright{
+    margin-top:25px;
+    font-size:0.9rem;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:2.4rem;
+}
+
+.hero p{
+    font-size:1rem;
+}
+
+.about{
+    flex-direction:column;
+    text-align:center;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+
+<header>
+
+    <div class="hero">
+
+        <h1>She Can Foundation</h1>
+
+        <p>
+            Empowering women and girls through education,
+            leadership, skill development, and equal opportunities
+            to build a brighter future.
+        </p>
+
+        <a href="#about" class="btn">
+            Become a Volunteer →
+        </a>
+
+    </div>
+
+</header>
+
+<!-- ABOUT -->
+
+<section id="about" class="about">
+
+    <img
+    src="https://images.unsplash.com/photo-1593113598332-cd288d649433?w=800"
+    alt="Women Empowerment">
+
+    <div class="about-content">
+
+        <h2>About Us</h2>
+
+        <p>
+            She Can Foundation is a non-profit organization
+            dedicated to empowering women and young girls through
+            education, mentorship, leadership programs, and skill
+            development initiatives. We believe every woman deserves
+            the opportunity to learn, grow, and lead with confidence.
+            Our mission is to create a supportive environment where
+            women can unlock their potential and contribute
+            positively to society.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- IMPACT -->
+
+<section class="impact">
+
+    <div class="card">
+        <h3>500+</h3>
+        <p>Women Empowered</p>
+    </div>
+
+    <div class="card">
+        <h3>100+</h3>
+        <p>Workshops Conducted</p>
+    </div>
+
+    <div class="card">
+        <h3>50+</h3>
+        <p>Communities Reached</p>
+    </div>
+
+</section>
+
+<!-- QUOTE -->
+
+<section class="quote">
+
+    <h2>
+        “When women rise, communities thrive. Together we can
+        create opportunities, inspire change, and build a more
+        inclusive future.”
+    </h2>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h3>She Can Foundation</h3>
+
+    <p>
+        Empower • Educate • Inspire
+    </p>
+
+    <div class="footer-links">
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <p class="copyright">
+        © 2026 She Can Foundation. All Rights Reserved.
+    </p>
+
+</footer>
+
+</body>
+</html>
